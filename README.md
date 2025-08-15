@@ -1,5 +1,5 @@
 # ns3-mmwave fork for ns-O-RAN
-
+#Ahmed Samir Ashour
 ================================
 
 This repository is a fork of the [ns3-mmwave project](https://github.com/nyuwireless-unipd/ns3-mmwave) with updates to make it work with the [ns3-o-ran-e2](https://github.com/o-ran-sc/sim-ns3-o-ran-e2) ns-3 module.
